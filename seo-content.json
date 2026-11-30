@@ -1,0 +1,69 @@
+{
+  "origin": "https://laundrynearme.pages.dev",
+  "siteName": "Laundry Services Near Me",
+  "slug": "laundry-dry-cleaning-and-fabric-care-guide",
+  "categoryLabel": "laundry service",
+  "kicker": "Laundry and fabric care",
+  "title": "Choosing a Laundry Service: Wash Types, Stain Treatment, Pricing and Garment Checks",
+  "description": "Compare nearby laundry services by wash method, dry cleaning, stain handling, turnaround time, garment care and loss or damage policies.",
+  "intro": "Laundry services differ in equipment, detergents, fabric handling and turnaround. Before handing over valuable garments, confirm the cleaning method, item count, stain treatment, pricing and how the service handles damage or missing pieces.",
+  "guideCardTitle": "Laundry guide: cleaning methods, stains and garment care",
+  "guideCardDescription": "Know what to ask before handing over everyday clothes, delicate fabrics or dry-clean-only items.",
+  "sections": [
+    {
+      "heading": "Choose the cleaning method for the garment",
+      "body": "Read the garment care label and tell the laundry team about delicate fabric, colour bleeding, embellishments, leather, down filling or dry-clean-only instructions. A wash-and-fold service is not the same as professional dry cleaning or wet cleaning. Ask the provider to explain the method and any risk before treating a valuable item.",
+      "points": [
+        "Check care labels and point out delicate or valuable items.",
+        "Separate colour-sensitive garments and items with special trims.",
+        "Ask whether dry cleaning or a specialist process is available.",
+        "Do not assume every stain or fabric can be safely treated."
+      ]
+    },
+    {
+      "heading": "Record items, stains and pricing",
+      "body": "Count garments at drop-off and ask for a receipt that lists the items or package weight. Identify stains and tell staff what caused them if known; home remedies can sometimes set stains, so avoid aggressive rubbing or untested chemicals. Confirm whether the price is per piece, per kilogram or by service type, and whether express service costs extra.",
+      "points": [
+        "Get an item count or weight on the receipt.",
+        "Point out stains and previous treatment attempts.",
+        "Confirm pressing, folding, packaging and express charges.",
+        "Ask how fragile items are tagged and tracked."
+      ]
+    },
+    {
+      "heading": "Inspect garments at collection",
+      "body": "Check the returned items against the receipt before leaving. Look for missing buttons, damage, odour, colour transfer or incomplete stain removal. Report problems promptly using the shop's documented process and keep the receipt until the issue is resolved. Ask how clean clothes should be stored after collection.",
+      "points": [
+        "Count garments before leaving the counter.",
+        "Inspect delicate items and visible stains.",
+        "Keep the service receipt and agreed delivery date.",
+        "Store clean clothing dry and away from direct moisture."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is dry cleaning suitable for every delicate garment?",
+      "a": "No. Check the care label and ask the cleaner to inspect the fabric and trim. Some garments need specialist treatment or may not be suitable for a particular process."
+    },
+    {
+      "q": "Should I try to remove a stain before sending clothes to a laundry?",
+      "a": "Avoid aggressive rubbing or untested chemicals. Tell the cleaner what caused the stain and what, if anything, you already applied."
+    },
+    {
+      "q": "How are laundry prices usually calculated?",
+      "a": "Some services charge per piece, by weight or by cleaning method, with separate fees for pressing, express service or delicate items. Confirm the total before handing over clothes."
+    },
+    {
+      "q": "What should I do if a garment is missing or damaged?",
+      "a": "Compare items against the receipt and report the issue promptly through the laundry's documented process. Keep the receipt and any delivery record."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Department of Consumer Affairs",
+      "url": "https://consumeraffairs.nic.in/",
+      "note": "Consumer awareness and grievance information for service purchases."
+    }
+  ]
+}
