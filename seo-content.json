@@ -65,5 +65,66 @@
       "url": "https://consumeraffairs.nic.in/",
       "note": "Consumer awareness and grievance information for service purchases."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "laundry-dry-cleaning-fabric-care-and-delivery-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "laundry service",
+      "title": "Choosing a Laundry or Dry Cleaner: Fabric Care, Charges and Delivery Checks",
+      "description": "A practical guide to checking laundry services, fabric-care instructions, itemised charges, stain treatment and collection terms.",
+      "intro": "A nearby laundry listing helps you locate a service, but it does not confirm turnaround time, treatment method or responsibility for delicate items. Check the garment label, explain any stains and agree on charges and delivery terms before handing items over.",
+      "sections": [
+        {
+          "heading": "Check the garment label and explain the fabric",
+          "body": "Different fabrics, dyes and finishes can react differently to washing, heat and solvents. Read the care label and point out delicate trims, stains, repairs or colour-transfer concerns. For valuable garments, ask the cleaner to explain the proposed process before proceeding.",
+          "points": [
+            "Check care labels and disclose delicate materials or trims.",
+            "Point out stains and explain any previous treatment.",
+            "Ask about a test or special handling for valuable garments."
+          ]
+        },
+        {
+          "heading": "Confirm charges and turnaround time",
+          "body": "Pricing may depend on garment type, weight, treatment, stain work or express service. Ask whether the quote includes ironing, folding, packaging and delivery. Record the promised collection date and make sure special instructions are written on the receipt or order ticket.",
+          "points": [
+            "Confirm whether pricing is per item, kilogram or service type.",
+            "Ask about extra charges for stain treatment or express work.",
+            "Keep the receipt with item count and promised collection date."
+          ]
+        },
+        {
+          "heading": "Check items at collection",
+          "body": "Count garments and inspect visible condition before leaving. If an item is missing or damaged, raise it promptly using the order ticket and the cleaner's complaint process. Store the receipt until all items are collected and the service issue, if any, is resolved.",
+          "points": [
+            "Check the item count against the collection receipt.",
+            "Inspect important garments before leaving the shop.",
+            "Report missing or damaged items promptly with order details."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can a laundry service guarantee removal of every stain?",
+          "a": "No. Results depend on the fabric, stain and previous treatment. Ask the cleaner to explain likely outcomes before processing."
+        },
+        {
+          "q": "Should I mention a delicate fabric or valuable garment?",
+          "a": "Yes. Show the care label and explain any special handling needs before handing the garment over."
+        },
+        {
+          "q": "What should I do if an item is missing at collection?",
+          "a": "Keep the order ticket and contact the cleaner promptly with the item description and collection details."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Department of Consumer Affairs",
+          "url": "https://consumeraffairs.nic.in/",
+          "note": "Consumer awareness and grievance information for service purchases."
+        }
+      ]
+    }
   ]
 }
